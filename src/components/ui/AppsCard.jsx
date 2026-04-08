@@ -3,9 +3,8 @@ import { FaDownload, FaStar } from "react-icons/fa";
 import { Link } from "react-router";
 
 const AppsCard = ({ app }) => {
-  console.log(app);
   return (
-    <Link className="card bg-base-100 shadow-sm">
+    <Link to={`/apps/${app.id}`} className="card bg-base-100 shadow-sm">
       <figure className="">
         <img src={app.image} alt="Shoes" className="h-50 w-auto" />
       </figure>
